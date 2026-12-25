@@ -1,0 +1,11 @@
+# 고딩 농부 (GODING FARMER) — 운영 의존성
+Flask>=3.0,<4
+Flask-SQLAlchemy>=3.1,<4
+SQLAlchemy>=2.0,<3
+Flask-Session>=0.8,<1
+requests>=2.31,<3
+python-dotenv>=1.0,<2
+gunicorn>=23,<28
+Pillow>=10,<14
+# PostgreSQL로 전환(DATABASE_URL)할 때 필요
+psycopg2-binary>=2.9,<3
